@@ -1,0 +1,48 @@
+@use 'tokens' as t;
+.about { @include t.grid(2); align-items: center; }
+.about__image { border-radius: var(--radius); width: 100%; }
+.services { @include t.grid(4); }
+.service {
+  background: var(--panel);
+  padding: 1.25rem;
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  &__number { color: var(--accent); font-weight: bold; }
+  &__link { margin-top: auto; font-weight: bold; font-size: .9rem; }
+}
+.service__title, .service__text { margin: 0; }
+.panel { background: var(--panel); border-radius: var(--radius); padding: clamp(1rem, 4vw, 3rem); }
+.reviews { @include t.grid(3); }
+.review { margin: 0; padding: 1rem; border-left: 2px solid var(--accent); }
+.review__author { display: block; color: var(--muted); font-size: .8rem; margin-top: .7rem; }
+.faq { max-width: 44rem; margin: auto; display: grid; gap: .6rem; }
+.faq__item { background: var(--paper); border-radius: 5px; padding: .8rem 1rem; }
+.faq__question { cursor: pointer; font-weight: bold; }
+.faq__answer { margin: .5rem 0 0; }
+.contact { background: var(--accent); color: white; padding-block: 4rem; text-align: center; }
+.contact__note { font-size: .8rem; }
+.footer__inner { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; padding-block: .8rem; font-size: .9rem; }
+
+.socials {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: 1.5rem;
+  &__link {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    padding: .55rem .9rem;
+    color: var(--white);
+    border: 1px solid var(--white);
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color .2s, color .2s;
+    &:hover { background: var(--white); color: var(--accent-dark); }
+    &:focus-visible { outline-color: var(--white); }
+  }
+  &__icon { width: 1.1rem; height: 1.1rem; flex-shrink: 0; }
+}

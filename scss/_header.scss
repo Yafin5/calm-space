@@ -1,0 +1,6 @@
+.header { border-bottom: 1px solid #e9d4bc; }
+.header__inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; flex-wrap: wrap; }
+.brand { font-weight: bold; font-size: 1.2rem; text-decoration: none; }
+.nav { display: flex; gap: .7rem 1.4rem; flex-wrap: wrap; }
+.nav__link { text-decoration: none; font-size: .9rem; }
+.nav__link:hover { text-decoration: underline; }

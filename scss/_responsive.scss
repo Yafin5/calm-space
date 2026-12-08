@@ -1,0 +1,11 @@
+@media (max-width: 900px) {
+  .services, .reviews { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .about, .services, .reviews { grid-template-columns: minmax(0, 1fr); }
+  .header__inner { align-items: flex-start; flex-direction: column; }
+  .hero__actions { flex-direction: column; align-items: stretch; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .button, .socials__link { transition: none; }
+}

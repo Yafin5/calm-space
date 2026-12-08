@@ -1,0 +1,8 @@
+.hero { background: #f6dfbe; text-align: center; padding-block: clamp(3rem, 9vw, 8rem); }
+.hero__title { font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.15; margin: 0; }
+.hero__text { max-width: 36rem; margin: 1rem auto 1.6rem; color: var(--muted); }
+.hero__actions { display: flex; justify-content: center; flex-wrap: wrap; gap: .75rem; }
+.button { display: inline-flex; align-items: center; justify-content: center; padding: .7rem 1.2rem; text-decoration: none; background: var(--accent); color: white; border: 1px solid var(--accent); border-radius: 6px; transition: background-color .2s, color .2s; }
+.button:hover { background: var(--accent-dark); color: white; }
+.button--outline { background: transparent; color: var(--accent-dark); }
+.button--light { background: white; color: var(--accent-dark); border-color: white; }
